@@ -1,0 +1,54 @@
+.keynote {
+  --keynote-font-size-scale-factor: 0.01;
+  --keynote-font-size-base: calc(min(100vh, 100vw) * var(--keynote-font-size-scale-factor));
+  --keynote-font-size-h1: calc(var(--keynote-font-size-base) * 9.6);
+  --keynote-font-size-h2: calc(var(--keynote-font-size-base) * 7.2);
+  --keynote-font-size-h3: calc(var(--keynote-font-size-base) * 6.4);
+  --keynote-font-size-h4: calc(var(--keynote-font-size-base) * 4.8);
+  --keynote-font-size-h5: calc(var(--keynote-font-size-base) * 3.6);
+  --keynote-font-size-p: calc(var(--keynote-font-size-base) * 3.6);
+  --keynote-font-size-s1: calc(var(--keynote-font-size-base) * 2.4);
+  h1,h2,h3,h4,h5,h6,p,li,th,td {
+    color: rgb(var(--mdui-color-primary));
+  }
+  h1 {
+    font-size: var(--keynote-font-size-h1);
+    margin: 0;
+  }
+  h2 {
+    font-size: var(--keynote-font-size-h2);
+    margin: 0;
+  }
+  h3 {
+    font-size: var(--keynote-font-size-h3);
+    margin: 0;
+  }
+  h4 {
+    font-size: var(--keynote-font-size-h4);
+    margin: 0;
+  }
+  h5 {
+    font-size: var(--keynote-font-size-h5);
+  }
+  .fh1 {
+    font-size: var(--keynote-font-size-h1);
+  }
+  .fh2 {
+    font-size: var(--keynote-font-size-h2);
+  }
+  .fh3 {
+    font-size: var(--keynote-font-size-h3);
+  }
+  .fh4 {
+    font-size: var(--keynote-font-size-h4);
+  }
+  .fh5 {
+    font-size: var(--keynote-font-size-h5);
+  }
+  .fs1 {
+    font-size: var(--keynote-font-size-s1);
+  }
+  p, li, th, td {
+    font-size: var(--keynote-font-size-p);
+  }
+}

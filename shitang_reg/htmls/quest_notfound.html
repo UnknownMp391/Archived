@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>您请求的问卷不存在</title>
+    <style type="text/css">
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #FFF0F5; /* 浅粉色背景 */
+            color: #4B0082; /* 深紫色文字 */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .error-container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(146, 84, 222, 0.15);
+            max-width: 500px;
+            width: 90%;
+        }
+        
+        h1 {
+            color: #D32F2F; /* 红色强调错误 */
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+        
+        .error-icon {
+            font-size: 3rem;
+            color: #D32F2F;
+            margin-bottom: 20px;
+        }
+        
+        .error-message {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #6A0DAD;
+        }
+        
+        .home-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #8A2BE2; /* 紫色按钮 */
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        
+        .home-btn:hover {
+            background-color: #9932CC; /* 深紫色悬停状态 */
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(138, 43, 226, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="error-icon">❌</div>
+        <h1>错误: 问卷%s不存在</h1>
+        <p class="error-message">您请求的问卷可能已被删除。</p>
+        <a href="/" class="home-btn">返回首页</a>
+    </div>
+</body>
+</html>

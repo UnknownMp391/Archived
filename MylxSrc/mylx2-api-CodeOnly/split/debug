@@ -1,0 +1,25 @@
+u{i}: User
+	u: UserName
+	n: nickName
+	b: bio
+	Tc: createdAt
+	aI: avatar
+
+p{i}: Post
+	u: userId
+	t: title
+	c: content
+	Tc: createdAt
+
+pi{i}: List
+
+token:
+	token: userId
+
+Cu:
+	p: Post
+	fi: Following
+	fr: Follower
+
+u-i: userName -> userId
+

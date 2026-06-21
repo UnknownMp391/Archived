@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+	<meta>
+		<name>a</name>
+		<author>UnknownMp</author>
+		<view
+			screenProportion="16:9"
+			scaleBase="100"
+			fontScaleFactor="0.0005"
+			defaultBitmapColor="#00"
+			tabSize="2"
+		/>
+		<font
+			name="SourceHanSans"
+			regular="fonts/SourceHanSansSC-Normal.otf"
+			bold="fonts/SourceHanSansSC-Bold.otf"
+			italic="fonts/SourceHanSansSC-Italic.otf"
+		/>
+	</meta>
+	<style font="SourceHanSans" color="#ff" />
+	<background>
+		<!--<image
+			name="背景图片"
+			src="71-014-1.jpg"
+			width="100%"
+			height="100%"
+		/>-->
+	</background>
+	<overlay>
+		<style alpha="60%" color="#ff" fontSize='18'>
+			<text x="-400" y="-155">
+				<bold>PXMLR </bold> By <bold>UnknownMp</bold><br/>
+				一个基于 XML 文件定义幻灯片的解析和渲染实现<br/>
+				Python 语言驱动<br/>
+				LXML 解析 XML<br/>
+				Pygame 渲染<br/>
+			</text>
+		</style>
+	</overlay>
+	<page name="空白页" />
+	<page name="Main">
+		<style fontSize="80">
+			<text x="120" y="40">
+				<bold>Headline: The students are student !</bold><br/>
+			</text>
+		</style>
+		<style fontSize="30">
+			<text x="120" y="160">
+				<tab/>Today I am a SB.
+			</text>
+		</style>
+	</page>
+
+</document>

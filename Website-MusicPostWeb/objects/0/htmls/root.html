@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title></title>
+</head><body>
+<form action="/post" method="post">
+姓名(仅用做验证):
+<input type="text" name="name" id="name" required/>
+<br/>
+歌名(如果希望自己上去点就填无):
+<input type="text" name="song" id="song" required/>
+<br/>
+歌手(可选):
+<input type="text" name="own" id="own"/>
+<br/>
+MV?
+<input type="checkbox" id="mv" name="mv" value="yes"/>
+<br/>
+大概歌名?
+<input type="checkbox" id="blur" name="blur" value="yes"/>
+<br/>
+<input type="submit" value="提交"/><br/>
+<input type="reset" value="重置"/><br/>
+<a href="/list">点此查看所有点歌记录(放歌用)</a>
+<br/><br/>By 潘浩侣(MinecraftMp) Using Python
+</body>
+</html>

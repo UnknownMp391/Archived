@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>完成</title>
+    <style type="text/css">
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #FFD1DC; /* 粉红色背景 */
+            padding: 50px;
+            color: #6A0DAD; /* 紫色系文字 */
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #4B0082; /* 更深的紫色 */
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            margin: 15px 0;
+        }
+        strong {
+            color: #800080; /* 紫色 */
+        }
+        .invite-code {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .copy-btn {
+            background-color: #9370DB; /* 中等紫色 */
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .copy-btn:hover {
+            background-color: #663399; /* 更深的紫色 */
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #BA55D3; /* 中等紫色 */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        a:hover {
+            background-color: #9932CC; /* 更深的紫色 */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>恭喜你, 答题通过!</h1>
+        <p>欢迎加入我们拾糖社区!</p>
+        <p>你的正确率: <strong>%s%%</strong></p>
+        <p>最低正确率: <strong>%s%%</strong></p>
+        <div class="invite-code">
+            <p>邀请码（务必复制）: <strong id="inviteCode">%s</strong></p>
+            <button class="copy-btn" onclick="copyInviteCode()">复制</button>
+        </div>
+        <p><a href="/member.php?mod=register">点我跳转到注册</a></p>
+    </div>
+
+    <script>
+        function copyInviteCode() {
+            const inviteCode = document.getElementById('inviteCode').textContent;
+            navigator.clipboard.writeText(inviteCode).then(() => {
+                alert('邀请码已复制到剪贴板: ' + inviteCode);
+            }).catch(err => {
+                console.error('无法复制邀请码: ', err);
+                // 备用复制方法
+                const textarea = document.createElement('textarea');
+                textarea.value = inviteCode;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                alert('邀请码已复制到剪贴板: ' + inviteCode);
+            });
+        }
+    </script>
+</body>
+</html>

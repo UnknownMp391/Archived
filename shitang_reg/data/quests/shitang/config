@@ -1,0 +1,7 @@
+safe.password.enable=False
+safe.password=tgcfbwjj
+limit.do.user=-1
+test=true
+test.random=true
+test.count=20
+title=拾糖入站测试

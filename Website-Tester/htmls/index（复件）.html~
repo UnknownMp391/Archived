@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>UnknownMp的问卷网站</title>
+	<link rel="icon" href="http://hk-1.lcf.icu:33971/website/logo.jpg" sizes="16x16">
+	<style type="text/css"></style>
+</head>
+<body>
+<h1>UnknownMp的问卷网站</h1><br/>
+我们的问卷:<br/>
+%s
+</body>
+</html>

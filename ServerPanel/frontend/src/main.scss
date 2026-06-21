@@ -1,0 +1,54 @@
+@import 'mdui/mdui.css';
+
+$font-family: Roboto, Noto Sans SC, PingFang SC, Lantinghei SC,
+	Microsoft Yahei, Hiragino Sans GB, "Microsoft Sans Serif",
+	WenQuanYi Micro Hei, sans-serif;
+
+$bg-color: rgb(var(--mdui-color-background));
+$error-color: rgb(var(--mdui-color-error));
+$on-error-color: rgb(var(--mdui-color-on-error));
+
+html {
+	scroll-padding-top: 64px;
+}
+
+body {
+	font-family: $font-family;
+	background-color: $bg-color;
+}
+
+pre {
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+mdui-card {
+	width: 100%;
+	padding: 8px;
+}
+
+mdui-text-field {
+	margin: 8px 0;
+}
+
+.warn {
+	background-color: $error-color;
+	color: $on-error-color;
+}
+
+.warn-text {
+	color: $error-color;
+}
+
+.pre-break {
+	white-space: pre-line;
+}
+
+.no-select {
+	user-select: none;
+}
+
+.main-limit {
+	max-width: 1200px;
+	margin: auto;
+}

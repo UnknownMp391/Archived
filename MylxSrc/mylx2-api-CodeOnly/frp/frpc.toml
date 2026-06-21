@@ -1,0 +1,9 @@
+serverAddr = "36.50.226.120"
+serverPort = 10104
+
+[[proxies]]
+name = "bckapi"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 35005
+remotePort = 35005

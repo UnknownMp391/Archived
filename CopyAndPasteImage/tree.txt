@@ -1,0 +1,56 @@
+.
+├── Makefile
+├── packages
+│   ├── newtonsoft.json.13.0.3
+│   │   ├── [Content_Types].xml
+│   │   ├── lib
+│   │   │   ├── net20
+│   │   │   │   ├── Newtonsoft.Json.dll
+│   │   │   │   └── Newtonsoft.Json.xml
+│   │   │   ├── net35
+│   │   │   │   ├── Newtonsoft.Json.dll
+│   │   │   │   └── Newtonsoft.Json.xml
+│   │   │   ├── net40
+│   │   │   │   ├── Newtonsoft.Json.dll
+│   │   │   │   └── Newtonsoft.Json.xml
+│   │   │   ├── net45
+│   │   │   │   ├── Newtonsoft.Json.dll
+│   │   │   │   └── Newtonsoft.Json.xml
+│   │   │   ├── net6.0
+│   │   │   │   ├── Newtonsoft.Json.dll
+│   │   │   │   └── Newtonsoft.Json.xml
+│   │   │   ├── netstandard1.0
+│   │   │   │   ├── Newtonsoft.Json.dll
+│   │   │   │   └── Newtonsoft.Json.xml
+│   │   │   ├── netstandard1.3
+│   │   │   │   ├── Newtonsoft.Json.dll
+│   │   │   │   └── Newtonsoft.Json.xml
+│   │   │   └── netstandard2.0
+│   │   │       ├── Newtonsoft.Json.dll
+│   │   │       └── Newtonsoft.Json.xml
+│   │   ├── LICENSE.md
+│   │   ├── Newtonsoft.Json.nuspec
+│   │   ├── package
+│   │   │   └── services
+│   │   │       └── metadata
+│   │   │           └── core-properties
+│   │   │               └── d209b95bc94842f88c554aec290ef888.psmdcp
+│   │   ├── packageIcon.png
+│   │   ├── README.md
+│   │   └── _rels
+│   └── SixLabors.ImageSharp.3.1.10
+│       ├── build
+│       │   └── SixLabors.ImageSharp.props
+│       ├── lib
+│       │   └── net6.0
+│       │       ├── SixLabors.ImageSharp.dll
+│       │       └── SixLabors.ImageSharp.xml
+│       ├── LICENSE
+│       ├── sixlabors.imagesharp.128.png
+│       └── SixLabors.ImageSharp.3.1.10.nupkg
+├── Program.cs
+├── README.md
+├── test.sh
+└── tree.txt
+
+21 directories, 33 files

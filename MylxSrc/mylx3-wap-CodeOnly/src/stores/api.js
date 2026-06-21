@@ -1,0 +1,118 @@
+import { ref, computed, watch } from 'vue'
+import { defineStore } from 'pinia'
+import { useSSRContext } from 'vue'
+import axios from 'axios'
+
+import { objectToQueryString, getCookie, setCookie } from '@/utils.js'
+
+const cookieName = 'mylxToken'
+
+const apiMapping = {
+	'localhost:5173': ['http://127.0.0.1:28001/','http://127.0.0.1:28001/'],
+	'default-ms7817.lan:28000': ['http://mylx-3-frontend:28001/','http://{{hostname}}:28001/'],
+	'': ['/api/','/api/']
+}
+
+function replaceUrl(url) {
+	return url
+		.replace('{{hostname}}',window.location.hostname)
+		.replace('{{port}}',window.location.port)
+		.replace('{{protocol}}',window.location.protocol)
+}
+
+export const useApiStore = defineStore('api', () => {
+	let host = import.meta.env.SSR ? useSSRContext().host : window.location.host
+	let entry = apiMapping[host] ? apiMapping[host] : apiMapping['']
+	let endpoint = import.meta.env.SSR ? entry[0] : replaceUrl(entry[1])
+	var inited = false
+	var initializing = false
+	async function apiGet(url, data) {
+		const realURL = data 
+			? `${endpoint}${url}?${objectToQueryString(data)}`
+			: `${endpoint}${url}`
+		try {
+			let start = Date.now()
+			const response = await axios.get(realURL)
+			let stop = Date.now()
+			return {
+				status: response.status,
+				data: response.data,
+				start, stop,
+				duration: stop - start,
+				isSSR: import.meta.env.SSR
+			}
+		} catch (error) {
+			if (error.response) {
+				return {
+					status: error.response.status,
+					data: error.response.data,
+					isSSR: import.meta.env.SSR
+				}
+			} else {
+				return {
+					status: -1,
+					data: null
+				}
+			}
+		}
+	}
+	async function apiPost(url, data) {
+		const realURL = `${endpoint}${url}`;
+		try {
+			let start = Date.now()
+			const response = await axios.post(realURL, data, {
+				headers: { 'Content-Type': 'application/json' }
+			})
+			let stop = Date.now()
+			return {
+				status: response.status,
+				data: response.data,
+				start, stop,
+				duration: stop - start,
+				isSSR: import.meta.env.SSR
+			}
+		} catch (error) {
+			if (error.response) {
+				return {
+					status: error.response.status,
+					data: error.response.data,
+					isSSR: import.meta.env.SSR
+				}
+			} else {
+				return {
+					status: -1,
+					data: null
+				}
+			}
+		}
+	}
+	async function init() {
+		if (inited) return
+		if (initializing) {
+			while (initializing) {
+				await new Promise((resolve) => setTimeout(resolve, 100))
+			}
+			return
+		}
+		initializing = true
+		//Inited
+		let cookie = import.meta.env.SSR ? useSSRContext().cookie[cookieName] : getCookie(cookieName)
+		inited = true
+		initializing = false
+		if (!import.meta.env.SSR) {
+			console.log(`[API] Inited! endpoint: ${endpoint}`)
+		}
+	}
+	async function reInit(){
+		inited = false
+		await init()
+	}
+	async function test() {
+		return await apiGet('1/test')
+	}
+	return {
+		init,
+		reInit,
+		test
+	}
+})

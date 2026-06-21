@@ -1,0 +1,8 @@
+Initial commit (by create-cloudflare CLI)
+
+Details:
+  C3 = create-cloudflare@2.64.9
+  project name = ao3-reparse-api
+  package manager = npm@11.11.0
+  wrangler = wrangler@4.75.0
+  git = 2.53.0

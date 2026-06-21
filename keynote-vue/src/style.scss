@@ -1,0 +1,32 @@
+$font-family: 
+  "Roboto Flex",
+  "Roboto",
+  -apple-system,
+  BlinkMacSystemFont,
+  "Segoe UI",
+  "PingFang SC",
+  "Microsoft YaHei",
+  "Hiragino Sans GB",
+  sans-serif;
+
+$bg-color: rgb(var(--mdui-color-background));
+
+
+body {
+  font-family: $font-family;
+  background-color: $bg-color;
+  
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 1s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}

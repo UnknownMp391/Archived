@@ -1,0 +1,4 @@
+用户名:%s<br/>
+<a href="/">首页</a><br/>
+<a href="/account/">用户中心</a><br/>
+<a href="/account/quests">我的投票</a><br/>

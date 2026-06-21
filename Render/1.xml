@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+	<meta>
+		<name>天官赐福</name>
+		<author>UnknownMp</author>
+		<view
+			screenProportion="16:9"
+			scaleBase="100"
+			fontScaleFactor="0.0005"
+			defaultBitmapColor="#00"
+		/>
+		<font
+			name="SourceHanSans"
+			regular="fonts/SourceHanSansSC-Normal.otf"
+			bold="fonts/SourceHanSansSC-Bold.otf"
+		/>
+	</meta>
+	<style font="SourceHanSans" fontSize="16" color="#00" />
+	<background>
+		<image
+			name="背景图片"
+			src="71-014-1.jpg"
+			width="100%"
+			height="100%"
+		/>
+	</background>
+	<overlay>
+		<style alpha="30%">
+			<text x="-400" y="-85.5">
+				<bold>PXMLR </bold>on Python + Pygame + LXML<br/>
+				By <bold>UnknownMp</bold><br/>
+				A XML based slideshow parser and render.
+			</text>
+		</style>
+		<!-- 赐我伴奏做背景音频 -->
+		<audio
+			name="背景音乐" 
+			src="audio/bg.wav"
+			loop="yes"
+			volume="10%"
+		/>
+	</overlay>
+	<page name="空白页" />
+	<page name="标题">
+		<style fontSize="60">
+			<text name="标题" x="256" y="162">
+				<bold>Heaven Official's Blessing (天官赐福)</bold>
+			</text>
+		</style>
+		<style fontSize="40">
+			<text x="480" y="270" adjust="">
+				A Story about dreams and never giving up.<br/>
+				<italic>一个关于梦想,永不放弃的故事</italic>
+			</text>
+		</style>
+		<style fontSize="35">
+			<text name="" x="256" y="450">
+				Author: Mo Xiang Tong Xiu (墨香铜臭)<br/>
+				Main Character:   Hua Cheng (花城)<br/>
+				<tab/><tab/><tab/><tab/><space/>Xie Lian (谢怜)
+			</text>
+		</style>
+		<style fontSize="26">
+			<text name="演讲者" x="160" y="720">
+				Speaker:  UnknownMp 
+			</text>
+		</style>
+	</page>
+	<page name="关于作者">
+		<style fontSize="40">
+			<text x="160" y="144">
+				<bold>About the Author:</bold><br/>
+			</text>
+		</style>
+		<style fontSize="30">
+			<text x="160" y="216">
+				<tab/>Mo Xiang Tong Xiu, a Internet writer from JJWXC (晋江文学城).<br/><br/>
+				<tab/>In 2014, she began writing her firist novel, "The Scum Villains's Self-Saving System". This was the<br/>
+				beginning of her live in novel. And in 2015, she published the "Grandmaster of Demonic Cultivation",<br/>
+				it soon became popular, and shebecame known.
+			</text>
+			<image
+				src="20240326161418.png"
+				x="1080"
+				y="450"
+				height="250"
+			/>
+			<text x="1080" y="700">MXTX's Avatar</text>
+		</style>
+	</page>
+	<page name="故事梗概">
+		<style fontSize="40">
+			<text x="10%" y="16%">
+				<bold>Story retell:</bold><br/>
+			</text>
+		</style>
+		<style fontSize="30">
+			<text x="10%" y="24%">
+				<tab/>Before about 800 years, three is a country called Xian Le (仙乐). The country has a prince called<br/>
+				Xie Lian (谢怜).<br/>
+				<tab/>Every few years, there is a big event in this country call "Shang Yuan Ji Tian You" (上元祭天游).
+			</text>
+		</style>
+	</page>
+</document>

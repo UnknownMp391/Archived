@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>问卷%s需要验证</title>
+    <style type="text/css">
+        body {
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            background-color: #FFD1DC; /* 粉红色背景 */
+            padding: 20px;
+            margin: 0;
+            color: #6A0DAD; /* 紫色系文字 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 40px 60px;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+        }
+        h1 {
+            color: #4B0082; /* 深紫色 */
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+        .form-group {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1rem;
+            color: #6A0DAD;
+            font-weight: 500;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #E6E6FA;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+        input[type="text"]:focus {
+            border-color: #BA55D3;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(186, 85, 211, 0.2);
+        }
+        input[type="submit"] {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #8A2BE2; /* 紫色按钮 */
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(138, 43, 226, 0.3);
+            width: 100%;
+        }
+        input[type="submit"]:hover {
+            background-color: #9932CC; /* 深紫色悬停效果 */
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(138, 43, 226, 0.4);
+        }
+        .icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #BA55D3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">🔒</div>
+        <h1>问卷%s需要验证</h1>
+        <form action="/quest_verify/%s" method="POST">
+            <div class="form-group">
+                <label for="password">输入密码:</label>
+                <input type="password" id="password" name="password" placeholder="请输入访问密码" required>
+            </div>
+            <input type="submit" value="确定">
+        </form>
+    </div>
+</body>
+</html>
